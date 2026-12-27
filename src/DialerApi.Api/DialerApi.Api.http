@@ -1,0 +1,6 @@
+@DialerApi.Api_HostAddress = http://localhost:5249
+
+GET {{DialerApi.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

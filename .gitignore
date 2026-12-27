@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+artifacts/
+publish/
+appsettings.Production.json
+appsettings.Local.json
+src/DialerApi.Api/appsettings.json
+logs/
